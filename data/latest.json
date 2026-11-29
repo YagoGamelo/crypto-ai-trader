@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-29T10:57:21+00:00",
-  "model_updated_at": "2026-11-28T13:33:24+00:00",
+  "generated_at_utc": "2026-11-29T19:11:08+00:00",
+  "model_updated_at": "2026-11-29T19:11:08+00:00",
   "forecast_horizon": "5 velas diárias; não representa previsão a 30 minutos",
   "quote_interval": "30 minutos (última vela completa; fonte com possíveis atrasos)",
   "universe_count": 185,
-  "model_coverage": 170,
+  "model_coverage": 169,
   "recent_30m_quotes": 53,
   "buy_candidates": 0,
-  "sell_if_held": 107,
+  "sell_if_held": 105,
   "top_up": [
     {
       "symbol": "MAR",
@@ -25,7 +25,7 @@
         "close": 421.100006,
         "change_30m_pct": 0.314,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -44,7 +44,7 @@
         "close": 681.599976,
         "change_30m_pct": -0.193,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -63,7 +63,7 @@
         "close": 59.25,
         "change_30m_pct": -0.017,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -82,7 +82,7 @@
         "close": 92.445,
         "change_30m_pct": -0.65,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -101,7 +101,7 @@
         "close": 213.110001,
         "change_30m_pct": -0.12,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     }
@@ -110,38 +110,38 @@
     {
       "symbol": "SHIB-USD",
       "market": "Cripto",
-      "prob_up_pct": 6.8,
-      "prob_down_pct": 93.2,
+      "prob_up_pct": 6.9,
+      "prob_down_pct": 93.1,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 2.0,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 1.9,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "VENDER SE DETIDO",
       "quote": {
-        "close": 3e-06,
-        "change_30m_pct": -0.286,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 4e-06,
+        "change_30m_pct": 0.0,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "BONK-USD",
       "market": "Cripto",
-      "prob_up_pct": 9.6,
-      "prob_down_pct": 90.4,
+      "prob_up_pct": 9.7,
+      "prob_down_pct": 90.3,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 0.6,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 0.1,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "VENDER SE DETIDO",
       "quote": {
         "close": 2e-06,
-        "change_30m_pct": -0.495,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "change_30m_pct": 0.0,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -160,7 +160,7 @@
         "close": 92.705002,
         "change_30m_pct": 0.054,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -179,26 +179,26 @@
         "close": 281.809998,
         "change_30m_pct": 0.514,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "MINA-USD",
       "market": "Cripto",
-      "prob_up_pct": 25.2,
-      "prob_down_pct": 74.8,
+      "prob_up_pct": 24.6,
+      "prob_down_pct": 75.4,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 9.2,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 8.2,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "VENDER SE DETIDO",
       "quote": {
-        "close": 0.0387,
-        "change_30m_pct": -0.258,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.0406,
+        "change_30m_pct": -0.49,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     }
@@ -207,76 +207,76 @@
     {
       "symbol": "BTC-USD",
       "market": "Cripto",
-      "prob_up_pct": 37.1,
-      "prob_down_pct": 62.9,
+      "prob_up_pct": 36.8,
+      "prob_down_pct": 63.2,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 10.1,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 11.4,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 58387.25,
-        "change_30m_pct": -0.334,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 60562.578125,
+        "change_30m_pct": -0.187,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "ETH-USD",
       "market": "Cripto",
-      "prob_up_pct": 38.3,
-      "prob_down_pct": 61.7,
+      "prob_up_pct": 37.8,
+      "prob_down_pct": 62.2,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 9.9,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 9.0,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 1610.619995,
-        "change_30m_pct": -0.589,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 1670.51001,
+        "change_30m_pct": -0.081,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "SOL-USD",
       "market": "Cripto",
-      "prob_up_pct": 41.9,
-      "prob_down_pct": 58.1,
+      "prob_up_pct": 41.5,
+      "prob_down_pct": 58.5,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 5.3,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 9.2,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 69.339996,
-        "change_30m_pct": -0.331,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 72.510002,
+        "change_30m_pct": 0.014,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "XRP-USD",
       "market": "Cripto",
-      "prob_up_pct": 33.0,
-      "prob_down_pct": 67.0,
+      "prob_up_pct": 32.1,
+      "prob_down_pct": 67.9,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 5.7,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 6.6,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.9168,
-        "change_30m_pct": -0.315,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.9492,
+        "change_30m_pct": -0.179,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -287,34 +287,34 @@
       "prob_down_pct": 66.7,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 5.9,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 6.9,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.14038,
-        "change_30m_pct": -0.616,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.14631,
+        "change_30m_pct": -0.442,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "DOGE-USD",
       "market": "Cripto",
-      "prob_up_pct": 29.9,
-      "prob_down_pct": 70.1,
+      "prob_up_pct": 30.9,
+      "prob_down_pct": 69.1,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 13.0,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 12.4,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
-      "signal": "VENDER SE DETIDO",
+      "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.05552,
-        "change_30m_pct": -0.359,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.05822,
+        "change_30m_pct": -0.291,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -325,129 +325,129 @@
       "prob_down_pct": 61.2,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 1.2,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 0.7,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 6.27,
-        "change_30m_pct": -0.713,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 6.516,
+        "change_30m_pct": -0.184,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "LINK-USD",
       "market": "Cripto",
-      "prob_up_pct": 40.2,
-      "prob_down_pct": 59.8,
-      "better_than_baseline": true,
+      "prob_up_pct": null,
+      "prob_down_pct": null,
+      "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 1.0,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": null,
+      "forecast_asof_daily": null,
       "forecast_horizon": "5 velas diárias",
-      "signal": "FECHAR SE DETIDO",
+      "signal": "SEM MODELO",
       "quote": {
-        "close": 9.052,
-        "change_30m_pct": -0.756,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 9.289,
+        "change_30m_pct": -0.322,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "DOT-USD",
       "market": "Cripto",
-      "prob_up_pct": 27.8,
-      "prob_down_pct": 72.2,
+      "prob_up_pct": 27.1,
+      "prob_down_pct": 72.8,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 4.0,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 3.4,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "VENDER SE DETIDO",
       "quote": {
-        "close": 0.6232,
-        "change_30m_pct": -0.384,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.6442,
+        "change_30m_pct": -0.217,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "LTC-USD",
       "market": "Cripto",
-      "prob_up_pct": 35.8,
-      "prob_down_pct": 64.2,
+      "prob_up_pct": 35.6,
+      "prob_down_pct": 64.4,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 1.5,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 1.8,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 42.931999,
-        "change_30m_pct": -0.418,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 44.237999,
+        "change_30m_pct": -0.481,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "BCH-USD",
       "market": "Cripto",
-      "prob_up_pct": 39.9,
-      "prob_down_pct": 60.1,
+      "prob_up_pct": 41.2,
+      "prob_down_pct": 58.8,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 10.3,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 10.9,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 203.889999,
-        "change_30m_pct": -0.396,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 213.919998,
+        "change_30m_pct": 0.244,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "XLM-USD",
       "market": "Cripto",
-      "prob_up_pct": 31.5,
-      "prob_down_pct": 68.5,
+      "prob_up_pct": 31.9,
+      "prob_down_pct": 68.1,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 20.2,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 19.5,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.12038,
-        "change_30m_pct": -0.301,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.12366,
+        "change_30m_pct": -0.223,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "ATOM-USD",
       "market": "Cripto",
-      "prob_up_pct": 42.1,
-      "prob_down_pct": 57.9,
+      "prob_up_pct": 41.5,
+      "prob_down_pct": 58.5,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 8.8,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 10.0,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 1.1355,
-        "change_30m_pct": -0.106,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 1.1757,
+        "change_30m_pct": 0.676,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -467,133 +467,133 @@
     {
       "symbol": "AAVE-USD",
       "market": "Cripto",
-      "prob_up_pct": 42.5,
-      "prob_down_pct": 57.5,
+      "prob_up_pct": 41.3,
+      "prob_down_pct": 58.7,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 17.8,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 15.3,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 89.43,
-        "change_30m_pct": -0.722,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 93.32,
+        "change_30m_pct": -0.861,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "ETC-USD",
       "market": "Cripto",
-      "prob_up_pct": 30.1,
-      "prob_down_pct": 69.9,
+      "prob_up_pct": 30.6,
+      "prob_down_pct": 69.4,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 15.8,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 16.5,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 5.591,
-        "change_30m_pct": -0.303,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 5.789,
+        "change_30m_pct": -0.618,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "FIL-USD",
       "market": "Cripto",
-      "prob_up_pct": 33.5,
-      "prob_down_pct": 66.5,
+      "prob_up_pct": 32.4,
+      "prob_down_pct": 67.6,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 21.9,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 22.1,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.4952,
-        "change_30m_pct": -0.622,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.5202,
+        "change_30m_pct": -0.23,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "NEAR-USD",
       "market": "Cripto",
-      "prob_up_pct": 44.9,
-      "prob_down_pct": 55.1,
+      "prob_up_pct": 43.9,
+      "prob_down_pct": 56.1,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 12.4,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 15.1,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 2.8644,
-        "change_30m_pct": -0.576,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 3.015,
+        "change_30m_pct": 0.249,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "ICP-USD",
       "market": "Cripto",
-      "prob_up_pct": 48.7,
-      "prob_down_pct": 51.3,
+      "prob_up_pct": 48.3,
+      "prob_down_pct": 51.7,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 11.3,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 11.5,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 1.8704,
-        "change_30m_pct": -0.964,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 1.9493,
+        "change_30m_pct": 0.082,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "ALGO-USD",
       "market": "Cripto",
-      "prob_up_pct": 40.9,
-      "prob_down_pct": 59.1,
+      "prob_up_pct": 40.7,
+      "prob_down_pct": 59.3,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 10.8,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 11.7,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.07594,
-        "change_30m_pct": -0.511,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.07966,
+        "change_30m_pct": -0.5,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "HBAR-USD",
       "market": "Cripto",
-      "prob_up_pct": 31.2,
-      "prob_down_pct": 68.8,
+      "prob_up_pct": 30.6,
+      "prob_down_pct": 69.4,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 8.3,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 9.0,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.05077,
-        "change_30m_pct": -0.548,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.05289,
+        "change_30m_pct": -0.057,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -637,65 +637,65 @@
       "quote": {
         "close": 0.000629,
         "change_30m_pct": 0.0,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "OP-USD",
       "market": "Cripto",
-      "prob_up_pct": 34.2,
-      "prob_down_pct": 65.8,
+      "prob_up_pct": 33.9,
+      "prob_down_pct": 66.1,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 4.0,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 5.0,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.06717,
-        "change_30m_pct": -0.563,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.07118,
+        "change_30m_pct": -0.364,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "INJ-USD",
       "market": "Cripto",
-      "prob_up_pct": 53.3,
-      "prob_down_pct": 46.7,
+      "prob_up_pct": 52.9,
+      "prob_down_pct": 47.1,
       "better_than_baseline": true,
       "approved_for_paper": false,
       "calibration_error_pct": 5.6,
-      "forecast_asof_daily": "2026-11-27",
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "ESPERAR",
       "quote": {
-        "close": 5.982,
-        "change_30m_pct": -0.73,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 6.218,
+        "change_30m_pct": 0.501,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "RENDER-USD",
       "market": "Cripto",
-      "prob_up_pct": 37.7,
-      "prob_down_pct": 62.3,
+      "prob_up_pct": 38.6,
+      "prob_down_pct": 61.4,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 17.5,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 17.7,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 1.2825,
-        "change_30m_pct": -0.589,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 1.3405,
+        "change_30m_pct": 0.09,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -715,19 +715,19 @@
     {
       "symbol": "CRV-USD",
       "market": "Cripto",
-      "prob_up_pct": 33.8,
-      "prob_down_pct": 66.2,
+      "prob_up_pct": 34.5,
+      "prob_down_pct": 65.5,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 4.8,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 5.5,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.1655,
-        "change_30m_pct": -0.361,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.1713,
+        "change_30m_pct": -0.175,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -747,57 +747,57 @@
     {
       "symbol": "MKR-USD",
       "market": "Cripto",
-      "prob_up_pct": 48.1,
-      "prob_down_pct": 51.9,
+      "prob_up_pct": 53.1,
+      "prob_down_pct": 46.9,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 5.7,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 7.2,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
-      "signal": "FECHAR SE DETIDO",
+      "signal": "ESPERAR",
       "quote": {
-        "close": 1039.398193,
-        "change_30m_pct": -0.306,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 1095.519897,
+        "change_30m_pct": 1.241,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "SNX-USD",
       "market": "Cripto",
-      "prob_up_pct": 34.5,
-      "prob_down_pct": 65.5,
+      "prob_up_pct": 33.8,
+      "prob_down_pct": 66.2,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 9.5,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 10.1,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.13449,
-        "change_30m_pct": -1.161,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.14269,
+        "change_30m_pct": 0.091,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "LDO-USD",
       "market": "Cripto",
-      "prob_up_pct": 39.9,
-      "prob_down_pct": 60.1,
+      "prob_up_pct": 40.4,
+      "prob_down_pct": 59.6,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 8.5,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 8.6,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.23782,
-        "change_30m_pct": 0.788,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.23515,
+        "change_30m_pct": -1.21,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -817,323 +817,323 @@
     {
       "symbol": "SAND-USD",
       "market": "Cripto",
-      "prob_up_pct": 34.1,
-      "prob_down_pct": 65.9,
+      "prob_up_pct": 34.3,
+      "prob_down_pct": 65.7,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 13.1,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 12.9,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.0319,
-        "change_30m_pct": -1.238,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.0335,
+        "change_30m_pct": 0.0,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "MANA-USD",
       "market": "Cripto",
-      "prob_up_pct": 39.7,
-      "prob_down_pct": 60.3,
+      "prob_up_pct": 41.1,
+      "prob_down_pct": 58.9,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 3.3,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 2.2,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.0532,
-        "change_30m_pct": -0.746,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.0549,
+        "change_30m_pct": -0.543,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "AXS-USD",
       "market": "Cripto",
-      "prob_up_pct": 37.3,
-      "prob_down_pct": 62.7,
+      "prob_up_pct": 36.9,
+      "prob_down_pct": 63.1,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 1.2,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 1.0,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.6014,
-        "change_30m_pct": -0.546,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.6203,
+        "change_30m_pct": -0.673,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "CHZ-USD",
       "market": "Cripto",
-      "prob_up_pct": 26.9,
-      "prob_down_pct": 73.1,
+      "prob_up_pct": 29.7,
+      "prob_down_pct": 70.3,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 13.4,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 14.1,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "VENDER SE DETIDO",
       "quote": {
-        "close": 0.008366,
-        "change_30m_pct": -0.523,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.008575,
+        "change_30m_pct": -0.14,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "ENJ-USD",
       "market": "Cripto",
-      "prob_up_pct": 32.0,
-      "prob_down_pct": 68.0,
+      "prob_up_pct": 32.1,
+      "prob_down_pct": 67.9,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 8.1,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 6.6,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.017802,
-        "change_30m_pct": -0.529,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.01849,
+        "change_30m_pct": 0.325,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "BAT-USD",
       "market": "Cripto",
-      "prob_up_pct": 35.8,
-      "prob_down_pct": 64.2,
+      "prob_up_pct": 36.9,
+      "prob_down_pct": 63.1,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 7.3,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 7.1,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.07091,
-        "change_30m_pct": -0.617,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.07369,
+        "change_30m_pct": -0.594,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "ZEC-USD",
       "market": "Cripto",
-      "prob_up_pct": 50.7,
-      "prob_down_pct": 49.3,
+      "prob_up_pct": 53.8,
+      "prob_down_pct": 46.2,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 6.2,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 5.5,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "ESPERAR",
       "quote": {
-        "close": 694.799988,
-        "change_30m_pct": -0.571,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 750.77002,
+        "change_30m_pct": -0.564,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "DASH-USD",
       "market": "Cripto",
-      "prob_up_pct": 36.8,
-      "prob_down_pct": 63.2,
+      "prob_up_pct": 37.3,
+      "prob_down_pct": 62.7,
       "better_than_baseline": true,
       "approved_for_paper": false,
       "calibration_error_pct": 4.9,
-      "forecast_asof_daily": "2026-11-27",
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 34.529999,
-        "change_30m_pct": -0.145,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 36.099998,
+        "change_30m_pct": -0.578,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "XTZ-USD",
       "market": "Cripto",
-      "prob_up_pct": 32.8,
-      "prob_down_pct": 67.2,
+      "prob_up_pct": 34.9,
+      "prob_down_pct": 65.1,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 2.7,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 7.5,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.2187,
-        "change_30m_pct": 0.046,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.2252,
+        "change_30m_pct": -0.133,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "EOS-USD",
       "market": "Cripto",
-      "prob_up_pct": 39.9,
-      "prob_down_pct": 60.1,
+      "prob_up_pct": 39.4,
+      "prob_down_pct": 60.6,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 5.6,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 4.0,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.059843,
-        "change_30m_pct": -0.678,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.062651,
+        "change_30m_pct": 0.255,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "KAVA-USD",
       "market": "Cripto",
-      "prob_up_pct": 50.3,
-      "prob_down_pct": 49.7,
+      "prob_up_pct": 51.5,
+      "prob_down_pct": 48.5,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 10.0,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 9.2,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "ESPERAR",
       "quote": {
-        "close": 0.0269,
-        "change_30m_pct": -0.738,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.0277,
+        "change_30m_pct": -0.36,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "FLOW-USD",
       "market": "Cripto",
-      "prob_up_pct": 30.1,
-      "prob_down_pct": 69.9,
+      "prob_up_pct": 27.6,
+      "prob_down_pct": 72.4,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 5.3,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 6.9,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
-      "signal": "FECHAR SE DETIDO",
+      "signal": "VENDER SE DETIDO",
       "quote": {
-        "close": 0.01367,
-        "change_30m_pct": -0.219,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.01411,
+        "change_30m_pct": 0.642,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "MINA-USD",
       "market": "Cripto",
-      "prob_up_pct": 25.2,
-      "prob_down_pct": 74.8,
+      "prob_up_pct": 24.6,
+      "prob_down_pct": 75.4,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 9.2,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 8.2,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "VENDER SE DETIDO",
       "quote": {
-        "close": 0.0387,
-        "change_30m_pct": -0.258,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.0406,
+        "change_30m_pct": -0.49,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "ZIL-USD",
       "market": "Cripto",
-      "prob_up_pct": 34.0,
-      "prob_down_pct": 66.0,
+      "prob_up_pct": 29.3,
+      "prob_down_pct": 70.7,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 12.9,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 13.6,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
-      "signal": "FECHAR SE DETIDO",
+      "signal": "VENDER SE DETIDO",
       "quote": {
-        "close": 0.000797,
-        "change_30m_pct": -0.252,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.000835,
+        "change_30m_pct": 0.368,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "1INCH-USD",
       "market": "Cripto",
-      "prob_up_pct": 26.9,
-      "prob_down_pct": 73.1,
-      "better_than_baseline": true,
+      "prob_up_pct": 27.3,
+      "prob_down_pct": 72.7,
+      "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 11.1,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 3.8,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "VENDER SE DETIDO",
       "quote": {
-        "close": 0.05364,
-        "change_30m_pct": -0.777,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.05526,
+        "change_30m_pct": -0.754,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "YFI-USD",
       "market": "Cripto",
-      "prob_up_pct": 35.5,
-      "prob_down_pct": 64.5,
+      "prob_up_pct": 35.6,
+      "prob_down_pct": 64.4,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 3.9,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 5.1,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 1535.359985,
-        "change_30m_pct": -0.809,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 1588.069946,
+        "change_30m_pct": -0.826,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "SHIB-USD",
       "market": "Cripto",
-      "prob_up_pct": 6.8,
-      "prob_down_pct": 93.2,
+      "prob_up_pct": 6.9,
+      "prob_down_pct": 93.1,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 2.0,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 1.9,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "VENDER SE DETIDO",
       "quote": {
-        "close": 3e-06,
-        "change_30m_pct": -0.286,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 4e-06,
+        "change_30m_pct": 0.0,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1153,57 +1153,57 @@
     {
       "symbol": "BONK-USD",
       "market": "Cripto",
-      "prob_up_pct": 9.6,
-      "prob_down_pct": 90.4,
+      "prob_up_pct": 9.7,
+      "prob_down_pct": 90.3,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 0.6,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 0.1,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "VENDER SE DETIDO",
       "quote": {
         "close": 2e-06,
-        "change_30m_pct": -0.495,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "change_30m_pct": 0.0,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "WIF-USD",
       "market": "Cripto",
-      "prob_up_pct": 38.5,
-      "prob_down_pct": 61.5,
+      "prob_up_pct": 38.9,
+      "prob_down_pct": 61.1,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 1.4,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 0.7,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.13089,
-        "change_30m_pct": -0.638,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.13975,
+        "change_30m_pct": 0.251,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "FLOKI-USD",
       "market": "Cripto",
-      "prob_up_pct": 25.6,
-      "prob_down_pct": 74.4,
+      "prob_up_pct": 25.3,
+      "prob_down_pct": 74.7,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 4.7,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 5.3,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "VENDER SE DETIDO",
       "quote": {
         "close": 1.6e-05,
-        "change_30m_pct": -0.445,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "change_30m_pct": 0.0,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1223,19 +1223,19 @@
     {
       "symbol": "FARTCOIN-USD",
       "market": "Cripto",
-      "prob_up_pct": 37.0,
-      "prob_down_pct": 63.0,
+      "prob_up_pct": 37.3,
+      "prob_down_pct": 62.7,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 3.9,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 2.5,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.07507,
-        "change_30m_pct": -1.015,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.07871,
+        "change_30m_pct": -0.317,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1272,15 +1272,15 @@
       "prob_down_pct": 65.7,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 2.4,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 2.5,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.000551,
-        "change_30m_pct": -0.775,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.000577,
+        "change_30m_pct": -0.311,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1298,46 +1298,46 @@
       "quote": {
         "close": 0.0,
         "change_30m_pct": 0.0,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "BOME-USD",
       "market": "Cripto",
-      "prob_up_pct": 48.1,
-      "prob_down_pct": 51.9,
+      "prob_up_pct": 49.5,
+      "prob_down_pct": 50.5,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 7.5,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 6.7,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.000443,
-        "change_30m_pct": -0.497,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.000464,
+        "change_30m_pct": 0.043,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "PNUT-USD",
       "market": "Cripto",
-      "prob_up_pct": 31.5,
-      "prob_down_pct": 68.5,
+      "prob_up_pct": 33.9,
+      "prob_down_pct": 66.1,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 8.1,
-      "forecast_asof_daily": "2026-11-27",
+      "calibration_error_pct": 10.2,
+      "forecast_asof_daily": "2026-11-28",
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.02522,
-        "change_30m_pct": -0.826,
-        "close_candle_start_utc": "2026-11-29T10:00:00+00:00",
-        "age_minutes": 57.4,
+        "close": 0.02652,
+        "change_30m_pct": -0.674,
+        "close_candle_start_utc": "2026-11-29T18:30:00+00:00",
+        "age_minutes": 41.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1382,7 +1382,7 @@
         "close": 358.700012,
         "change_30m_pct": 0.198,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1401,7 +1401,7 @@
         "close": 493.380005,
         "change_30m_pct": 0.35,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1420,7 +1420,7 @@
         "close": 150.619995,
         "change_30m_pct": 0.85,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1439,7 +1439,7 @@
         "close": 254.240005,
         "change_30m_pct": -0.212,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1458,7 +1458,7 @@
         "close": 274.779999,
         "change_30m_pct": 0.391,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1477,7 +1477,7 @@
         "close": 630.0,
         "change_30m_pct": 0.08,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1496,7 +1496,7 @@
         "close": 400.359985,
         "change_30m_pct": 0.293,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1515,7 +1515,7 @@
         "close": 425.86499,
         "change_30m_pct": 1.778,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1534,7 +1534,7 @@
         "close": 57.845001,
         "change_30m_pct": 3.244,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1553,7 +1553,7 @@
         "close": 60.98,
         "change_30m_pct": 0.494,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1570,9 +1570,9 @@
       "signal": "FECHAR SE DETIDO",
       "quote": {
         "close": 106.510002,
-        "change_30m_pct": -0.197,
+        "change_30m_pct": -0.214,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1591,7 +1591,7 @@
         "close": 197.580002,
         "change_30m_pct": -0.278,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1610,7 +1610,7 @@
         "close": 234.940002,
         "change_30m_pct": -0.267,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1629,7 +1629,7 @@
         "close": 247.639999,
         "change_30m_pct": -0.181,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1648,7 +1648,7 @@
         "close": 97.089996,
         "change_30m_pct": 0.653,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1667,7 +1667,7 @@
         "close": 179.440002,
         "change_30m_pct": 0.905,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1686,7 +1686,7 @@
         "close": 281.809998,
         "change_30m_pct": 0.514,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1702,10 +1702,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 312.329987,
-        "change_30m_pct": 0.219,
+        "close": 312.23999,
+        "change_30m_pct": 0.19,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1721,10 +1721,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "ESPERAR",
       "quote": {
-        "close": 645.76001,
-        "change_30m_pct": 1.082,
+        "close": 645.369995,
+        "change_30m_pct": 1.021,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1743,7 +1743,7 @@
         "close": 323.119995,
         "change_30m_pct": 2.571,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1762,7 +1762,7 @@
         "close": 192.679993,
         "change_30m_pct": 1.858,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1781,7 +1781,7 @@
         "close": 140.889999,
         "change_30m_pct": 2.604,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1800,7 +1800,7 @@
         "close": 1327.810059,
         "change_30m_pct": 1.329,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1816,10 +1816,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 350.369995,
-        "change_30m_pct": -0.293,
+        "close": 350.359985,
+        "change_30m_pct": -0.296,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1835,10 +1835,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "ESPERAR",
       "quote": {
-        "close": 141.880005,
-        "change_30m_pct": -0.049,
+        "close": 141.860001,
+        "change_30m_pct": -0.063,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1857,7 +1857,7 @@
         "close": 66.805,
         "change_30m_pct": -0.127,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1876,7 +1876,7 @@
         "close": 179.169998,
         "change_30m_pct": 0.059,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1895,7 +1895,7 @@
         "close": 59.25,
         "change_30m_pct": -0.017,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1927,7 +1927,7 @@
         "close": 106.959999,
         "change_30m_pct": -0.265,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1946,7 +1946,7 @@
         "close": 67.919998,
         "change_30m_pct": 0.384,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1965,7 +1965,7 @@
         "close": 322.820007,
         "change_30m_pct": -0.376,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1984,7 +1984,7 @@
         "close": 49.0,
         "change_30m_pct": -0.385,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2003,7 +2003,7 @@
         "close": 82.169998,
         "change_30m_pct": -0.237,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2022,7 +2022,7 @@
         "close": 810.710022,
         "change_30m_pct": -0.359,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2041,7 +2041,7 @@
         "close": 170.679993,
         "change_30m_pct": -0.443,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2060,7 +2060,7 @@
         "close": 430.345001,
         "change_30m_pct": -0.235,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2079,7 +2079,7 @@
         "close": 667.039978,
         "change_30m_pct": -0.211,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2098,7 +2098,7 @@
         "close": 316.109985,
         "change_30m_pct": -0.284,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2117,7 +2117,7 @@
         "close": 115.345001,
         "change_30m_pct": -0.496,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2136,7 +2136,7 @@
         "close": 582.72998,
         "change_30m_pct": 0.031,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2155,7 +2155,7 @@
         "close": 276.23999,
         "change_30m_pct": -0.076,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2174,7 +2174,7 @@
         "close": 28.495001,
         "change_30m_pct": -0.179,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2193,7 +2193,7 @@
         "close": 141.190002,
         "change_30m_pct": -0.134,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2212,7 +2212,7 @@
         "close": 292.75,
         "change_30m_pct": -0.058,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2231,7 +2231,7 @@
         "close": 1392.48999,
         "change_30m_pct": -0.093,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2250,7 +2250,7 @@
         "close": 351.519989,
         "change_30m_pct": -0.179,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2269,7 +2269,7 @@
         "close": 82.925003,
         "change_30m_pct": -0.114,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2288,7 +2288,7 @@
         "close": 474.75,
         "change_30m_pct": 0.305,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2307,7 +2307,7 @@
         "close": 177.160004,
         "change_30m_pct": -0.079,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2326,7 +2326,7 @@
         "close": 992.140015,
         "change_30m_pct": 0.112,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2345,7 +2345,7 @@
         "close": 430.579987,
         "change_30m_pct": -0.026,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2364,7 +2364,7 @@
         "close": 95.449997,
         "change_30m_pct": -0.115,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2383,7 +2383,7 @@
         "close": 681.599976,
         "change_30m_pct": -0.193,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2402,7 +2402,7 @@
         "close": 228.619995,
         "change_30m_pct": -0.175,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2421,7 +2421,7 @@
         "close": 108.150002,
         "change_30m_pct": -0.055,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2440,7 +2440,7 @@
         "close": 173.080002,
         "change_30m_pct": -0.046,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2459,7 +2459,7 @@
         "close": 97.665001,
         "change_30m_pct": 0.072,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2478,7 +2478,7 @@
         "close": 144.649994,
         "change_30m_pct": 0.149,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2497,7 +2497,7 @@
         "close": 1098.430054,
         "change_30m_pct": 0.03,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2516,7 +2516,7 @@
         "close": 133.139999,
         "change_30m_pct": 0.316,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2535,7 +2535,7 @@
         "close": 172.309998,
         "change_30m_pct": -0.012,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2554,18 +2554,18 @@
         "close": 361.350006,
         "change_30m_pct": -0.08,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
     {
       "symbol": "LOW",
       "market": "Ações",
-      "prob_up_pct": 51.1,
-      "prob_down_pct": 48.9,
+      "prob_up_pct": 54.3,
+      "prob_down_pct": 45.7,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 14.9,
+      "calibration_error_pct": 14.5,
       "forecast_asof_daily": "2026-11-27",
       "forecast_horizon": "5 velas diárias",
       "signal": "ESPERAR",
@@ -2573,7 +2573,7 @@
         "close": 236.287506,
         "change_30m_pct": -0.141,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2592,7 +2592,7 @@
         "close": 283.089996,
         "change_30m_pct": -0.095,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2611,7 +2611,7 @@
         "close": 108.800003,
         "change_30m_pct": -0.284,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2630,7 +2630,7 @@
         "close": 37.305,
         "change_30m_pct": -0.04,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2649,7 +2649,7 @@
         "close": 127.019997,
         "change_30m_pct": 0.142,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2668,7 +2668,7 @@
         "close": 26.075001,
         "change_30m_pct": 0.501,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2687,7 +2687,7 @@
         "close": 47.674999,
         "change_30m_pct": -0.136,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2706,7 +2706,7 @@
         "close": 23.25,
         "change_30m_pct": 0.108,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2725,7 +2725,7 @@
         "close": 160.520004,
         "change_30m_pct": -0.047,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2744,7 +2744,7 @@
         "close": 213.110001,
         "change_30m_pct": -0.12,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2763,7 +2763,7 @@
         "close": 136.645004,
         "change_30m_pct": -0.332,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2782,7 +2782,7 @@
         "close": 49.470001,
         "change_30m_pct": -0.141,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2801,7 +2801,7 @@
         "close": 559.924988,
         "change_30m_pct": -0.09,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2820,7 +2820,7 @@
         "close": 656.755005,
         "change_30m_pct": -0.368,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2839,7 +2839,7 @@
         "close": 323.304993,
         "change_30m_pct": -0.184,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2858,7 +2858,7 @@
         "close": 166.589996,
         "change_30m_pct": -0.287,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2877,7 +2877,7 @@
         "close": 603.640015,
         "change_30m_pct": -0.16,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2896,7 +2896,7 @@
         "close": 60.619999,
         "change_30m_pct": 0.116,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2915,7 +2915,7 @@
         "close": 13.375,
         "change_30m_pct": 0.034,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2934,7 +2934,7 @@
         "close": 172.25,
         "change_30m_pct": 0.309,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2953,7 +2953,7 @@
         "close": 57.75,
         "change_30m_pct": -1.011,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2972,7 +2972,7 @@
         "close": 273.480011,
         "change_30m_pct": -0.632,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2991,7 +2991,7 @@
         "close": 165.740005,
         "change_30m_pct": 0.455,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3010,7 +3010,7 @@
         "close": 292.720001,
         "change_30m_pct": -0.107,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3029,7 +3029,7 @@
         "close": 217.210007,
         "change_30m_pct": 0.507,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3048,7 +3048,7 @@
         "close": 366.980011,
         "change_30m_pct": 1.474,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3067,7 +3067,7 @@
         "close": 92.445,
         "change_30m_pct": -0.65,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3086,7 +3086,7 @@
         "close": 272.269989,
         "change_30m_pct": -0.599,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3105,7 +3105,7 @@
         "close": 150.490005,
         "change_30m_pct": -0.08,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3124,7 +3124,7 @@
         "close": 421.100006,
         "change_30m_pct": 0.314,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3143,7 +3143,7 @@
         "close": 37.220001,
         "change_30m_pct": -0.335,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3162,7 +3162,7 @@
         "close": 166.660004,
         "change_30m_pct": -0.12,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3181,7 +3181,7 @@
         "close": 358.149994,
         "change_30m_pct": -0.769,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3200,7 +3200,7 @@
         "close": 41.174999,
         "change_30m_pct": -0.097,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3219,7 +3219,7 @@
         "close": 105.805496,
         "change_30m_pct": -0.245,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3238,7 +3238,7 @@
         "close": 12.285,
         "change_30m_pct": -0.163,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3257,7 +3257,7 @@
         "close": 85.290001,
         "change_30m_pct": -0.17,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3276,7 +3276,7 @@
         "close": 725.919983,
         "change_30m_pct": -0.137,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3295,7 +3295,7 @@
         "close": 650.76001,
         "change_30m_pct": 0.595,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3314,7 +3314,7 @@
         "close": 357.875,
         "change_30m_pct": -0.135,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3333,7 +3333,7 @@
         "close": 667.289978,
         "change_30m_pct": -0.135,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3352,7 +3352,7 @@
         "close": 272.390015,
         "change_30m_pct": -0.214,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3371,7 +3371,7 @@
         "close": 506.369995,
         "change_30m_pct": -0.156,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3390,7 +3390,7 @@
         "close": 100.300003,
         "change_30m_pct": -0.035,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3409,7 +3409,7 @@
         "close": 57.855,
         "change_30m_pct": -0.19,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3428,7 +3428,7 @@
         "close": 66.684998,
         "change_30m_pct": -0.067,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3447,7 +3447,7 @@
         "close": 53.950001,
         "change_30m_pct": -0.148,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3466,7 +3466,7 @@
         "close": 158.6931,
         "change_30m_pct": -0.18,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3485,7 +3485,7 @@
         "close": 57.125,
         "change_30m_pct": -0.227,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3504,7 +3504,7 @@
         "close": 61.700001,
         "change_30m_pct": -0.073,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3523,7 +3523,7 @@
         "close": 183.990005,
         "change_30m_pct": -0.125,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3542,7 +3542,7 @@
         "close": 165.039993,
         "change_30m_pct": -0.181,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3561,7 +3561,7 @@
         "close": 92.705002,
         "change_30m_pct": 0.054,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3580,7 +3580,7 @@
         "close": 119.824997,
         "change_30m_pct": -0.096,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3599,7 +3599,7 @@
         "close": 43.720001,
         "change_30m_pct": 0.195,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3618,7 +3618,7 @@
         "close": 332.75,
         "change_30m_pct": -0.222,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3637,423 +3637,411 @@
         "close": 39.025002,
         "change_30m_pct": -0.712,
         "close_candle_start_utc": "2026-11-27T17:30:00+00:00",
-        "age_minutes": 2487.4,
+        "age_minutes": 2981.1,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     }
   ],
   "models": {
     "BTC-USD": {
-      "up_pct": 37.1,
-      "down_pct": 62.9,
-      "brier": 0.2428,
-      "baseline_brier": 0.253,
+      "up_pct": 36.8,
+      "down_pct": 63.2,
+      "brier": 0.2436,
+      "baseline_brier": 0.2524,
       "out_of_sample_count": 164,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 10.1,
+      "calibration_error_pct": 11.4,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "ETH-USD": {
-      "up_pct": 38.3,
-      "down_pct": 61.7,
-      "brier": 0.2545,
-      "baseline_brier": 0.2475,
+      "up_pct": 37.8,
+      "down_pct": 62.2,
+      "brier": 0.2525,
+      "baseline_brier": 0.2473,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 9.9,
+      "calibration_error_pct": 9.0,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "SOL-USD": {
-      "up_pct": 41.9,
-      "down_pct": 58.1,
-      "brier": 0.2488,
-      "baseline_brier": 0.2468,
+      "up_pct": 41.5,
+      "down_pct": 58.5,
+      "brier": 0.2473,
+      "baseline_brier": 0.2461,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 5.3,
+      "calibration_error_pct": 9.2,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "XRP-USD": {
-      "up_pct": 33.0,
-      "down_pct": 67.0,
-      "brier": 0.224,
-      "baseline_brier": 0.2328,
+      "up_pct": 32.1,
+      "down_pct": 67.9,
+      "brier": 0.2229,
+      "baseline_brier": 0.2322,
       "out_of_sample_count": 164,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 5.7,
+      "calibration_error_pct": 6.6,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "ADA-USD": {
       "up_pct": 33.3,
       "down_pct": 66.7,
-      "brier": 0.2389,
-      "baseline_brier": 0.2339,
+      "brier": 0.2405,
+      "baseline_brier": 0.234,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 5.9,
+      "calibration_error_pct": 6.9,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "DOGE-USD": {
-      "up_pct": 29.9,
-      "down_pct": 70.1,
-      "brier": 0.2401,
-      "baseline_brier": 0.2257,
-      "out_of_sample_count": 164,
-      "better_than_baseline": false,
-      "approved_for_paper": false,
-      "calibration_error_pct": 13.0,
-      "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
-    },
-    "AVAX-USD": {
-      "up_pct": 38.8,
-      "down_pct": 61.2,
-      "brier": 0.2464,
-      "baseline_brier": 0.2447,
-      "out_of_sample_count": 164,
-      "better_than_baseline": false,
-      "approved_for_paper": false,
-      "calibration_error_pct": 1.2,
-      "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
-    },
-    "LINK-USD": {
-      "up_pct": 40.2,
-      "down_pct": 59.8,
-      "brier": 0.2475,
-      "baseline_brier": 0.2476,
-      "out_of_sample_count": 164,
-      "better_than_baseline": true,
-      "approved_for_paper": false,
-      "calibration_error_pct": 1.0,
-      "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
-    },
-    "DOT-USD": {
-      "up_pct": 27.8,
-      "down_pct": 72.2,
-      "brier": 0.244,
-      "baseline_brier": 0.2389,
-      "out_of_sample_count": 164,
-      "better_than_baseline": false,
-      "approved_for_paper": false,
-      "calibration_error_pct": 4.0,
-      "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
-    },
-    "LTC-USD": {
-      "up_pct": 35.8,
-      "down_pct": 64.2,
-      "brier": 0.2411,
-      "baseline_brier": 0.2444,
-      "out_of_sample_count": 164,
-      "better_than_baseline": true,
-      "approved_for_paper": false,
-      "calibration_error_pct": 1.5,
-      "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
-    },
-    "BCH-USD": {
-      "up_pct": 39.9,
-      "down_pct": 60.1,
-      "brier": 0.2661,
-      "baseline_brier": 0.2515,
-      "out_of_sample_count": 164,
-      "better_than_baseline": false,
-      "approved_for_paper": false,
-      "calibration_error_pct": 10.3,
-      "high_confidence_test_samples": 2,
-      "daily_close_date": "2026-11-27"
-    },
-    "XLM-USD": {
-      "up_pct": 31.5,
-      "down_pct": 68.5,
-      "brier": 0.2641,
+      "up_pct": 30.9,
+      "down_pct": 69.1,
+      "brier": 0.2406,
       "baseline_brier": 0.2273,
-      "out_of_sample_count": 164,
-      "better_than_baseline": false,
-      "approved_for_paper": false,
-      "calibration_error_pct": 20.2,
-      "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
-    },
-    "ATOM-USD": {
-      "up_pct": 42.1,
-      "down_pct": 57.9,
-      "brier": 0.2553,
-      "baseline_brier": 0.2405,
-      "out_of_sample_count": 164,
-      "better_than_baseline": false,
-      "approved_for_paper": false,
-      "calibration_error_pct": 8.8,
-      "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
-    },
-    "AAVE-USD": {
-      "up_pct": 42.5,
-      "down_pct": 57.5,
-      "brier": 0.2818,
-      "baseline_brier": 0.2487,
-      "out_of_sample_count": 164,
-      "better_than_baseline": false,
-      "approved_for_paper": false,
-      "calibration_error_pct": 17.8,
-      "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
-    },
-    "ETC-USD": {
-      "up_pct": 30.1,
-      "down_pct": 69.9,
-      "brier": 0.2309,
-      "baseline_brier": 0.2207,
-      "out_of_sample_count": 164,
-      "better_than_baseline": false,
-      "approved_for_paper": false,
-      "calibration_error_pct": 15.8,
-      "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
-    },
-    "FIL-USD": {
-      "up_pct": 33.5,
-      "down_pct": 66.5,
-      "brier": 0.2744,
-      "baseline_brier": 0.2417,
-      "out_of_sample_count": 164,
-      "better_than_baseline": false,
-      "approved_for_paper": false,
-      "calibration_error_pct": 21.9,
-      "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
-    },
-    "NEAR-USD": {
-      "up_pct": 44.9,
-      "down_pct": 55.1,
-      "brier": 0.2604,
-      "baseline_brier": 0.2455,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
       "calibration_error_pct": 12.4,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
+    },
+    "AVAX-USD": {
+      "up_pct": 38.8,
+      "down_pct": 61.2,
+      "brier": 0.2454,
+      "baseline_brier": 0.2437,
+      "out_of_sample_count": 164,
+      "better_than_baseline": false,
+      "approved_for_paper": false,
+      "calibration_error_pct": 0.7,
+      "high_confidence_test_samples": 0,
+      "daily_close_date": "2026-11-28"
+    },
+    "DOT-USD": {
+      "up_pct": 27.1,
+      "down_pct": 72.8,
+      "brier": 0.2426,
+      "baseline_brier": 0.2379,
+      "out_of_sample_count": 164,
+      "better_than_baseline": false,
+      "approved_for_paper": false,
+      "calibration_error_pct": 3.4,
+      "high_confidence_test_samples": 0,
+      "daily_close_date": "2026-11-28"
+    },
+    "LTC-USD": {
+      "up_pct": 35.6,
+      "down_pct": 64.4,
+      "brier": 0.2422,
+      "baseline_brier": 0.2447,
+      "out_of_sample_count": 164,
+      "better_than_baseline": true,
+      "approved_for_paper": false,
+      "calibration_error_pct": 1.8,
+      "high_confidence_test_samples": 0,
+      "daily_close_date": "2026-11-28"
+    },
+    "BCH-USD": {
+      "up_pct": 41.2,
+      "down_pct": 58.8,
+      "brier": 0.2673,
+      "baseline_brier": 0.2519,
+      "out_of_sample_count": 164,
+      "better_than_baseline": false,
+      "approved_for_paper": false,
+      "calibration_error_pct": 10.9,
+      "high_confidence_test_samples": 2,
+      "daily_close_date": "2026-11-28"
+    },
+    "XLM-USD": {
+      "up_pct": 31.9,
+      "down_pct": 68.1,
+      "brier": 0.2635,
+      "baseline_brier": 0.226,
+      "out_of_sample_count": 164,
+      "better_than_baseline": false,
+      "approved_for_paper": false,
+      "calibration_error_pct": 19.5,
+      "high_confidence_test_samples": 0,
+      "daily_close_date": "2026-11-28"
+    },
+    "ATOM-USD": {
+      "up_pct": 41.5,
+      "down_pct": 58.5,
+      "brier": 0.2582,
+      "baseline_brier": 0.2405,
+      "out_of_sample_count": 164,
+      "better_than_baseline": false,
+      "approved_for_paper": false,
+      "calibration_error_pct": 10.0,
+      "high_confidence_test_samples": 0,
+      "daily_close_date": "2026-11-28"
+    },
+    "AAVE-USD": {
+      "up_pct": 41.3,
+      "down_pct": 58.7,
+      "brier": 0.2794,
+      "baseline_brier": 0.2483,
+      "out_of_sample_count": 164,
+      "better_than_baseline": false,
+      "approved_for_paper": false,
+      "calibration_error_pct": 15.3,
+      "high_confidence_test_samples": 0,
+      "daily_close_date": "2026-11-28"
+    },
+    "ETC-USD": {
+      "up_pct": 30.6,
+      "down_pct": 69.4,
+      "brier": 0.2321,
+      "baseline_brier": 0.2193,
+      "out_of_sample_count": 164,
+      "better_than_baseline": false,
+      "approved_for_paper": false,
+      "calibration_error_pct": 16.5,
+      "high_confidence_test_samples": 0,
+      "daily_close_date": "2026-11-28"
+    },
+    "FIL-USD": {
+      "up_pct": 32.4,
+      "down_pct": 67.6,
+      "brier": 0.2746,
+      "baseline_brier": 0.2406,
+      "out_of_sample_count": 164,
+      "better_than_baseline": false,
+      "approved_for_paper": false,
+      "calibration_error_pct": 22.1,
+      "high_confidence_test_samples": 0,
+      "daily_close_date": "2026-11-28"
+    },
+    "NEAR-USD": {
+      "up_pct": 43.9,
+      "down_pct": 56.1,
+      "brier": 0.2631,
+      "baseline_brier": 0.2447,
+      "out_of_sample_count": 164,
+      "better_than_baseline": false,
+      "approved_for_paper": false,
+      "calibration_error_pct": 15.1,
+      "high_confidence_test_samples": 0,
+      "daily_close_date": "2026-11-28"
     },
     "ICP-USD": {
-      "up_pct": 48.7,
-      "down_pct": 51.3,
-      "brier": 0.2714,
-      "baseline_brier": 0.2585,
+      "up_pct": 48.3,
+      "down_pct": 51.7,
+      "brier": 0.2709,
+      "baseline_brier": 0.2571,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 11.3,
+      "calibration_error_pct": 11.5,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "ALGO-USD": {
-      "up_pct": 40.9,
-      "down_pct": 59.1,
-      "brier": 0.2538,
-      "baseline_brier": 0.2446,
+      "up_pct": 40.7,
+      "down_pct": 59.3,
+      "brier": 0.2534,
+      "baseline_brier": 0.2432,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 10.8,
+      "calibration_error_pct": 11.7,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "HBAR-USD": {
-      "up_pct": 31.2,
-      "down_pct": 68.8,
-      "brier": 0.2348,
-      "baseline_brier": 0.2276,
+      "up_pct": 30.6,
+      "down_pct": 69.4,
+      "brier": 0.2343,
+      "baseline_brier": 0.2263,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 8.3,
+      "calibration_error_pct": 9.0,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "OP-USD": {
-      "up_pct": 34.2,
-      "down_pct": 65.8,
-      "brier": 0.2367,
-      "baseline_brier": 0.2355,
+      "up_pct": 33.9,
+      "down_pct": 66.1,
+      "brier": 0.2371,
+      "baseline_brier": 0.2344,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 4.0,
+      "calibration_error_pct": 5.0,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "INJ-USD": {
-      "up_pct": 53.3,
-      "down_pct": 46.7,
-      "brier": 0.2509,
-      "baseline_brier": 0.2532,
+      "up_pct": 52.9,
+      "down_pct": 47.1,
+      "brier": 0.2506,
+      "baseline_brier": 0.2536,
       "out_of_sample_count": 164,
       "better_than_baseline": true,
       "approved_for_paper": false,
       "calibration_error_pct": 5.6,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "RENDER-USD": {
-      "up_pct": 37.7,
-      "down_pct": 62.3,
-      "brier": 0.2564,
+      "up_pct": 38.6,
+      "down_pct": 61.4,
+      "brier": 0.2571,
       "baseline_brier": 0.2334,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 17.5,
+      "calibration_error_pct": 17.7,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "CRV-USD": {
-      "up_pct": 33.8,
-      "down_pct": 66.2,
-      "brier": 0.2392,
+      "up_pct": 34.5,
+      "down_pct": 65.5,
+      "brier": 0.2398,
       "baseline_brier": 0.2386,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 4.8,
+      "calibration_error_pct": 5.5,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "MKR-USD": {
-      "up_pct": 48.1,
-      "down_pct": 51.9,
-      "brier": 0.2408,
+      "up_pct": 53.1,
+      "down_pct": 46.9,
+      "brier": 0.2407,
       "baseline_brier": 0.2522,
       "out_of_sample_count": 164,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 5.7,
+      "calibration_error_pct": 7.2,
       "high_confidence_test_samples": 1,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "SNX-USD": {
-      "up_pct": 34.5,
-      "down_pct": 65.5,
-      "brier": 0.2379,
-      "baseline_brier": 0.2306,
+      "up_pct": 33.8,
+      "down_pct": 66.2,
+      "brier": 0.2375,
+      "baseline_brier": 0.2297,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 9.5,
+      "calibration_error_pct": 10.1,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "LDO-USD": {
-      "up_pct": 39.9,
-      "down_pct": 60.1,
-      "brier": 0.2544,
+      "up_pct": 40.4,
+      "down_pct": 59.6,
+      "brier": 0.2548,
       "baseline_brier": 0.2455,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 8.5,
+      "calibration_error_pct": 8.6,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "SAND-USD": {
-      "up_pct": 34.1,
-      "down_pct": 65.9,
-      "brier": 0.245,
-      "baseline_brier": 0.2338,
+      "up_pct": 34.3,
+      "down_pct": 65.7,
+      "brier": 0.2417,
+      "baseline_brier": 0.2324,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 13.1,
+      "calibration_error_pct": 12.9,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "MANA-USD": {
-      "up_pct": 39.7,
-      "down_pct": 60.3,
-      "brier": 0.2423,
-      "baseline_brier": 0.2427,
+      "up_pct": 41.1,
+      "down_pct": 58.9,
+      "brier": 0.2409,
+      "baseline_brier": 0.2418,
       "out_of_sample_count": 164,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 3.3,
+      "calibration_error_pct": 2.2,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "AXS-USD": {
-      "up_pct": 37.3,
-      "down_pct": 62.7,
-      "brier": 0.2314,
-      "baseline_brier": 0.2333,
+      "up_pct": 36.9,
+      "down_pct": 63.1,
+      "brier": 0.2296,
+      "baseline_brier": 0.2321,
       "out_of_sample_count": 164,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 1.2,
+      "calibration_error_pct": 1.0,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "CHZ-USD": {
-      "up_pct": 26.9,
-      "down_pct": 73.1,
-      "brier": 0.2246,
-      "baseline_brier": 0.2285,
+      "up_pct": 29.7,
+      "down_pct": 70.3,
+      "brier": 0.2264,
+      "baseline_brier": 0.2293,
       "out_of_sample_count": 164,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 13.4,
+      "calibration_error_pct": 14.1,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "ENJ-USD": {
-      "up_pct": 32.0,
-      "down_pct": 68.0,
-      "brier": 0.2324,
-      "baseline_brier": 0.2256,
+      "up_pct": 32.1,
+      "down_pct": 67.9,
+      "brier": 0.2281,
+      "baseline_brier": 0.224,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 8.1,
+      "calibration_error_pct": 6.6,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "BAT-USD": {
-      "up_pct": 35.8,
-      "down_pct": 64.2,
-      "brier": 0.2492,
-      "baseline_brier": 0.2391,
+      "up_pct": 36.9,
+      "down_pct": 63.1,
+      "brier": 0.2483,
+      "baseline_brier": 0.2382,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 7.3,
+      "calibration_error_pct": 7.1,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "ZEC-USD": {
-      "up_pct": 50.7,
-      "down_pct": 49.3,
-      "brier": 0.2522,
-      "baseline_brier": 0.25,
+      "up_pct": 53.8,
+      "down_pct": 46.2,
+      "brier": 0.2514,
+      "baseline_brier": 0.2509,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 6.2,
+      "calibration_error_pct": 5.5,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "DASH-USD": {
-      "up_pct": 36.8,
-      "down_pct": 63.2,
+      "up_pct": 37.3,
+      "down_pct": 62.7,
       "brier": 0.2372,
       "baseline_brier": 0.2449,
       "out_of_sample_count": 164,
@@ -4061,199 +4049,199 @@
       "approved_for_paper": false,
       "calibration_error_pct": 4.9,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "XTZ-USD": {
-      "up_pct": 32.8,
-      "down_pct": 67.2,
-      "brier": 0.2399,
+      "up_pct": 34.9,
+      "down_pct": 65.1,
+      "brier": 0.242,
       "baseline_brier": 0.2392,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 2.7,
+      "calibration_error_pct": 7.5,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "EOS-USD": {
-      "up_pct": 39.9,
-      "down_pct": 60.1,
-      "brier": 0.2531,
-      "baseline_brier": 0.2575,
+      "up_pct": 39.4,
+      "down_pct": 60.6,
+      "brier": 0.251,
+      "baseline_brier": 0.2555,
       "out_of_sample_count": 164,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 5.6,
+      "calibration_error_pct": 4.0,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "KAVA-USD": {
-      "up_pct": 50.3,
-      "down_pct": 49.7,
-      "brier": 0.2582,
+      "up_pct": 51.5,
+      "down_pct": 48.5,
+      "brier": 0.2567,
       "baseline_brier": 0.2673,
-      "out_of_sample_count": 164,
-      "better_than_baseline": true,
-      "approved_for_paper": false,
-      "calibration_error_pct": 10.0,
-      "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
-    },
-    "FLOW-USD": {
-      "up_pct": 30.1,
-      "down_pct": 69.9,
-      "brier": 0.2307,
-      "baseline_brier": 0.2303,
-      "out_of_sample_count": 164,
-      "better_than_baseline": false,
-      "approved_for_paper": false,
-      "calibration_error_pct": 5.3,
-      "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
-    },
-    "MINA-USD": {
-      "up_pct": 25.2,
-      "down_pct": 74.8,
-      "brier": 0.23,
-      "baseline_brier": 0.2424,
       "out_of_sample_count": 164,
       "better_than_baseline": true,
       "approved_for_paper": false,
       "calibration_error_pct": 9.2,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
+    },
+    "FLOW-USD": {
+      "up_pct": 27.6,
+      "down_pct": 72.4,
+      "brier": 0.2307,
+      "baseline_brier": 0.2286,
+      "out_of_sample_count": 164,
+      "better_than_baseline": false,
+      "approved_for_paper": false,
+      "calibration_error_pct": 6.9,
+      "high_confidence_test_samples": 0,
+      "daily_close_date": "2026-11-28"
+    },
+    "MINA-USD": {
+      "up_pct": 24.6,
+      "down_pct": 75.4,
+      "brier": 0.2235,
+      "baseline_brier": 0.241,
+      "out_of_sample_count": 164,
+      "better_than_baseline": true,
+      "approved_for_paper": false,
+      "calibration_error_pct": 8.2,
+      "high_confidence_test_samples": 0,
+      "daily_close_date": "2026-11-28"
     },
     "ZIL-USD": {
-      "up_pct": 34.0,
-      "down_pct": 66.0,
-      "brier": 0.2361,
+      "up_pct": 29.3,
+      "down_pct": 70.7,
+      "brier": 0.2386,
       "baseline_brier": 0.2237,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 12.9,
+      "calibration_error_pct": 13.6,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "1INCH-USD": {
-      "up_pct": 26.9,
-      "down_pct": 73.1,
+      "up_pct": 27.3,
+      "down_pct": 72.7,
       "brier": 0.2336,
-      "baseline_brier": 0.2341,
-      "out_of_sample_count": 164,
-      "better_than_baseline": true,
-      "approved_for_paper": false,
-      "calibration_error_pct": 11.1,
-      "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
-    },
-    "YFI-USD": {
-      "up_pct": 35.5,
-      "down_pct": 64.5,
-      "brier": 0.2371,
-      "baseline_brier": 0.2351,
+      "baseline_brier": 0.2328,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 3.9,
+      "calibration_error_pct": 3.8,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
+    },
+    "YFI-USD": {
+      "up_pct": 35.6,
+      "down_pct": 64.4,
+      "brier": 0.2356,
+      "baseline_brier": 0.2337,
+      "out_of_sample_count": 164,
+      "better_than_baseline": false,
+      "approved_for_paper": false,
+      "calibration_error_pct": 5.1,
+      "high_confidence_test_samples": 0,
+      "daily_close_date": "2026-11-28"
     },
     "SHIB-USD": {
-      "up_pct": 6.8,
-      "down_pct": 93.2,
-      "brier": 0.0837,
+      "up_pct": 6.9,
+      "down_pct": 93.1,
+      "brier": 0.0836,
       "baseline_brier": 0.1036,
       "out_of_sample_count": 164,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 2.0,
+      "calibration_error_pct": 1.9,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "BONK-USD": {
-      "up_pct": 9.6,
-      "down_pct": 90.4,
-      "brier": 0.0881,
-      "baseline_brier": 0.1309,
+      "up_pct": 9.7,
+      "down_pct": 90.3,
+      "brier": 0.083,
+      "baseline_brier": 0.1274,
       "out_of_sample_count": 164,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 0.6,
+      "calibration_error_pct": 0.1,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "WIF-USD": {
-      "up_pct": 38.5,
-      "down_pct": 61.5,
+      "up_pct": 38.9,
+      "down_pct": 61.1,
       "brier": 0.2396,
       "baseline_brier": 0.2412,
       "out_of_sample_count": 164,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 1.4,
+      "calibration_error_pct": 0.7,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "FLOKI-USD": {
-      "up_pct": 25.6,
-      "down_pct": 74.4,
-      "brier": 0.1903,
-      "baseline_brier": 0.2044,
+      "up_pct": 25.3,
+      "down_pct": 74.7,
+      "brier": 0.1879,
+      "baseline_brier": 0.2029,
       "out_of_sample_count": 164,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 4.7,
+      "calibration_error_pct": 5.3,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "FARTCOIN-USD": {
-      "up_pct": 37.0,
-      "down_pct": 63.0,
-      "brier": 0.2407,
-      "baseline_brier": 0.2438,
+      "up_pct": 37.3,
+      "down_pct": 62.7,
+      "brier": 0.2385,
+      "baseline_brier": 0.2433,
       "out_of_sample_count": 164,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 3.9,
+      "calibration_error_pct": 2.5,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "TURBO-USD": {
       "up_pct": 34.3,
       "down_pct": 65.7,
-      "brier": 0.2333,
+      "brier": 0.2331,
       "baseline_brier": 0.2321,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 2.4,
+      "calibration_error_pct": 2.5,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "BOME-USD": {
-      "up_pct": 48.1,
-      "down_pct": 51.9,
-      "brier": 0.2535,
-      "baseline_brier": 0.2659,
+      "up_pct": 49.5,
+      "down_pct": 50.5,
+      "brier": 0.2516,
+      "baseline_brier": 0.2645,
       "out_of_sample_count": 164,
       "better_than_baseline": true,
       "approved_for_paper": false,
-      "calibration_error_pct": 7.5,
+      "calibration_error_pct": 6.7,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "PNUT-USD": {
-      "up_pct": 31.5,
-      "down_pct": 68.5,
-      "brier": 0.229,
-      "baseline_brier": 0.2251,
+      "up_pct": 33.9,
+      "down_pct": 66.1,
+      "brier": 0.2291,
+      "baseline_brier": 0.224,
       "out_of_sample_count": 164,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 8.1,
+      "calibration_error_pct": 10.2,
       "high_confidence_test_samples": 0,
-      "daily_close_date": "2026-11-27"
+      "daily_close_date": "2026-11-28"
     },
     "AAPL": {
       "up_pct": 60.2,
@@ -5000,14 +4988,14 @@
       "daily_close_date": "2026-11-27"
     },
     "LOW": {
-      "up_pct": 51.1,
-      "down_pct": 48.9,
-      "brier": 0.2851,
-      "baseline_brier": 0.2522,
+      "up_pct": 54.3,
+      "down_pct": 45.7,
+      "brier": 0.2871,
+      "baseline_brier": 0.2519,
       "out_of_sample_count": 107,
       "better_than_baseline": false,
       "approved_for_paper": false,
-      "calibration_error_pct": 14.9,
+      "calibration_error_pct": 14.5,
       "high_confidence_test_samples": 0,
       "daily_close_date": "2026-11-27"
     },
