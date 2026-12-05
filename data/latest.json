@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-05T00:09:22+00:00",
+  "generated_at_utc": "2026-12-05T07:37:21+00:00",
   "model_updated_at": "2026-12-04T17:24:01+00:00",
   "forecast_horizon": "5 velas diárias; não representa previsão a 30 minutos",
   "quote_interval": "30 minutos (última vela completa; fonte com possíveis atrasos)",
@@ -25,7 +25,7 @@
         "close": 706.109985,
         "change_30m_pct": 0.471,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -44,7 +44,7 @@
         "close": 41.224998,
         "change_30m_pct": 0.061,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -63,7 +63,7 @@
         "close": 422.920013,
         "change_30m_pct": -0.001,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -82,7 +82,7 @@
         "close": 275.839996,
         "change_30m_pct": 0.109,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -101,7 +101,7 @@
         "close": 48.43,
         "change_30m_pct": -0.01,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     }
@@ -120,9 +120,9 @@
       "signal": "VENDER SE DETIDO",
       "quote": {
         "close": 3e-06,
-        "change_30m_pct": -1.01,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "change_30m_pct": 1.007,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -139,9 +139,9 @@
       "signal": "VENDER SE DETIDO",
       "quote": {
         "close": 2e-06,
-        "change_30m_pct": -1.734,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "change_30m_pct": 1.143,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -160,7 +160,7 @@
         "close": 284.709991,
         "change_30m_pct": -0.142,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -176,10 +176,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "VENDER SE DETIDO",
       "quote": {
-        "close": 1.3e-05,
-        "change_30m_pct": -0.299,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 1.4e-05,
+        "change_30m_pct": 0.584,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -195,10 +195,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "VENDER SE DETIDO",
       "quote": {
-        "close": 0.0344,
-        "change_30m_pct": -0.29,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.0357,
+        "change_30m_pct": 1.42,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     }
@@ -216,10 +216,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 45028.371094,
-        "change_30m_pct": -2.028,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 45014.0,
+        "change_30m_pct": 0.308,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -235,10 +235,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 1412.699951,
-        "change_30m_pct": 0.499,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 1409.180054,
+        "change_30m_pct": 0.345,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -254,10 +254,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 57.290001,
-        "change_30m_pct": 1.524,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 57.849998,
+        "change_30m_pct": 0.696,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -273,10 +273,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.7144,
-        "change_30m_pct": -1.611,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.7482,
+        "change_30m_pct": 0.904,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -292,10 +292,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.12239,
-        "change_30m_pct": 0.303,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.123,
+        "change_30m_pct": 1.293,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -311,10 +311,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.04694,
-        "change_30m_pct": -0.845,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.04651,
+        "change_30m_pct": 0.802,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -330,10 +330,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 5.433,
-        "change_30m_pct": 0.76,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 5.493,
+        "change_30m_pct": 0.715,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -349,10 +349,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 7.477,
-        "change_30m_pct": 0.255,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 7.578,
+        "change_30m_pct": 0.905,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -368,10 +368,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "SEM MODELO",
       "quote": {
-        "close": 0.508,
-        "change_30m_pct": -0.157,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.5127,
+        "change_30m_pct": 1.244,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -387,10 +387,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 33.498001,
-        "change_30m_pct": -1.468,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 34.159,
+        "change_30m_pct": 0.648,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -406,10 +406,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 173.020004,
-        "change_30m_pct": -1.075,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 170.550003,
+        "change_30m_pct": 1.175,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -425,10 +425,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "SEM MODELO",
       "quote": {
-        "close": 0.102618,
-        "change_30m_pct": 0.362,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.10612,
+        "change_30m_pct": 0.172,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -444,10 +444,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.9425,
-        "change_30m_pct": -0.391,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.987,
+        "change_30m_pct": 0.673,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -476,10 +476,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 77.209999,
-        "change_30m_pct": -0.605,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 77.669998,
+        "change_30m_pct": 0.896,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -495,10 +495,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "VENDER SE DETIDO",
       "quote": {
-        "close": 4.427,
-        "change_30m_pct": -0.673,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 4.371,
+        "change_30m_pct": 0.252,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -514,10 +514,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "VENDER SE DETIDO",
       "quote": {
-        "close": 0.4053,
-        "change_30m_pct": 1.885,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.4119,
+        "change_30m_pct": 1.03,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -533,10 +533,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 2.9671,
-        "change_30m_pct": 0.518,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 2.8791,
+        "change_30m_pct": 2.656,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -552,10 +552,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 1.6799,
-        "change_30m_pct": 9.511,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 1.5294,
+        "change_30m_pct": 1.191,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -571,10 +571,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.09678,
-        "change_30m_pct": 3.986,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.10753,
+        "change_30m_pct": 2.283,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -590,10 +590,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.04329,
-        "change_30m_pct": 1.572,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.04515,
+        "change_30m_pct": 0.467,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -637,8 +637,8 @@
       "quote": {
         "close": 0.000629,
         "change_30m_pct": 0.0,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -654,10 +654,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.06296,
-        "change_30m_pct": -1.625,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.06435,
+        "change_30m_pct": 0.767,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -673,10 +673,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "ESPERAR",
       "quote": {
-        "close": 5.244,
-        "change_30m_pct": 0.229,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 5.039,
+        "change_30m_pct": 1.736,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -692,10 +692,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 1.0356,
-        "change_30m_pct": -0.279,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 1.0649,
+        "change_30m_pct": 0.301,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -724,10 +724,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.1274,
-        "change_30m_pct": -2.896,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.1333,
+        "change_30m_pct": 0.452,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -756,10 +756,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "ESPERAR",
       "quote": {
-        "close": 880.654175,
-        "change_30m_pct": -0.002,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 968.390564,
+        "change_30m_pct": 0.409,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -776,9 +776,9 @@
       "signal": "FECHAR SE DETIDO",
       "quote": {
         "close": 0.11313,
-        "change_30m_pct": -0.291,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "change_30m_pct": -0.141,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -794,10 +794,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.18276,
-        "change_30m_pct": -1.007,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.18564,
+        "change_30m_pct": 1.266,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -826,10 +826,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.0267,
-        "change_30m_pct": 0.0,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.0273,
+        "change_30m_pct": -0.365,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -845,10 +845,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.0465,
-        "change_30m_pct": 0.649,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.0477,
+        "change_30m_pct": 0.633,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -864,10 +864,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.4876,
-        "change_30m_pct": -2.538,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.5009,
+        "change_30m_pct": 0.32,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -883,10 +883,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "VENDER SE DETIDO",
       "quote": {
-        "close": 0.006765,
-        "change_30m_pct": -3.15,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.006986,
+        "change_30m_pct": 0.23,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -902,10 +902,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.014905,
-        "change_30m_pct": -0.751,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.015136,
+        "change_30m_pct": 0.11,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -921,10 +921,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.05892,
-        "change_30m_pct": -0.825,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.06117,
+        "change_30m_pct": 0.377,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -940,10 +940,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "ESPERAR",
       "quote": {
-        "close": 942.280029,
-        "change_30m_pct": 3.52,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 851.390015,
+        "change_30m_pct": 2.227,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -959,10 +959,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 29.27,
-        "change_30m_pct": -1.115,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 28.530001,
+        "change_30m_pct": 0.316,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -978,10 +978,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.1866,
-        "change_30m_pct": -0.797,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.1895,
+        "change_30m_pct": 0.959,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -997,10 +997,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.048514,
-        "change_30m_pct": -1.507,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.050224,
+        "change_30m_pct": -0.907,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1016,10 +1016,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "ESPERAR",
       "quote": {
-        "close": 0.0267,
-        "change_30m_pct": 2.299,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.0252,
+        "change_30m_pct": -0.395,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1035,10 +1035,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "VENDER SE DETIDO",
       "quote": {
-        "close": 0.01137,
-        "change_30m_pct": -1.729,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.01101,
+        "change_30m_pct": -0.542,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1054,10 +1054,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "VENDER SE DETIDO",
       "quote": {
-        "close": 0.0344,
-        "change_30m_pct": -0.29,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.0357,
+        "change_30m_pct": 1.42,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1073,10 +1073,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.000663,
-        "change_30m_pct": -2.088,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.000688,
+        "change_30m_pct": 0.293,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1092,10 +1092,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "VENDER SE DETIDO",
       "quote": {
-        "close": 0.04536,
-        "change_30m_pct": -0.176,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.04597,
+        "change_30m_pct": 0.065,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1111,10 +1111,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 1299.819946,
-        "change_30m_pct": 0.099,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 1315.359985,
+        "change_30m_pct": 0.372,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1131,9 +1131,9 @@
       "signal": "VENDER SE DETIDO",
       "quote": {
         "close": 3e-06,
-        "change_30m_pct": -1.01,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "change_30m_pct": 1.007,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1163,9 +1163,9 @@
       "signal": "VENDER SE DETIDO",
       "quote": {
         "close": 2e-06,
-        "change_30m_pct": -1.734,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "change_30m_pct": 1.143,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1181,10 +1181,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.11646,
-        "change_30m_pct": -2.102,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.11795,
+        "change_30m_pct": -0.161,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1200,10 +1200,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "VENDER SE DETIDO",
       "quote": {
-        "close": 1.3e-05,
-        "change_30m_pct": -0.299,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 1.4e-05,
+        "change_30m_pct": 0.584,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1232,10 +1232,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.05837,
-        "change_30m_pct": -5.351,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.05511,
+        "change_30m_pct": 0.419,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1277,10 +1277,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.000474,
-        "change_30m_pct": 2.333,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.000467,
+        "change_30m_pct": -0.32,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1298,8 +1298,8 @@
       "quote": {
         "close": 0.0,
         "change_30m_pct": 0.0,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1315,10 +1315,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.000389,
-        "change_30m_pct": -2.084,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.000373,
+        "change_30m_pct": 0.14,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1334,10 +1334,10 @@
       "forecast_horizon": "5 velas diárias",
       "signal": "FECHAR SE DETIDO",
       "quote": {
-        "close": 0.02223,
-        "change_30m_pct": -2.585,
-        "close_candle_start_utc": "2026-12-04T23:00:00+00:00",
-        "age_minutes": 69.4,
+        "close": 0.02273,
+        "change_30m_pct": 0.044,
+        "close_candle_start_utc": "2026-12-05T07:00:00+00:00",
+        "age_minutes": 37.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1382,7 +1382,7 @@
         "close": 345.690002,
         "change_30m_pct": 0.322,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1401,7 +1401,7 @@
         "close": 450.019989,
         "change_30m_pct": 0.654,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1420,7 +1420,7 @@
         "close": 138.630005,
         "change_30m_pct": 0.793,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1439,7 +1439,7 @@
         "close": 254.369995,
         "change_30m_pct": 0.446,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1458,7 +1458,7 @@
         "close": 285.290009,
         "change_30m_pct": 0.56,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1477,7 +1477,7 @@
         "close": 625.619995,
         "change_30m_pct": 0.196,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1496,7 +1496,7 @@
         "close": 410.5,
         "change_30m_pct": 0.354,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1515,7 +1515,7 @@
         "close": 450.630005,
         "change_30m_pct": 0.171,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1534,7 +1534,7 @@
         "close": 58.465,
         "change_30m_pct": -0.468,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1553,7 +1553,7 @@
         "close": 57.98,
         "change_30m_pct": -0.404,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1572,7 +1572,7 @@
         "close": 97.470001,
         "change_30m_pct": 0.779,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1591,7 +1591,7 @@
         "close": 180.029999,
         "change_30m_pct": 0.346,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1610,7 +1610,7 @@
         "close": 218.570007,
         "change_30m_pct": 0.457,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1629,7 +1629,7 @@
         "close": 270.589996,
         "change_30m_pct": -0.111,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1648,7 +1648,7 @@
         "close": 109.480003,
         "change_30m_pct": 1.08,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1667,7 +1667,7 @@
         "close": 161.949997,
         "change_30m_pct": -1.021,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1686,7 +1686,7 @@
         "close": 282.089996,
         "change_30m_pct": -0.159,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1705,7 +1705,7 @@
         "close": 316.910004,
         "change_30m_pct": 0.83,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1724,7 +1724,7 @@
         "close": 727.106506,
         "change_30m_pct": -0.21,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1743,7 +1743,7 @@
         "close": 321.404999,
         "change_30m_pct": -0.126,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1762,7 +1762,7 @@
         "close": 196.404999,
         "change_30m_pct": -0.168,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1781,7 +1781,7 @@
         "close": 145.669998,
         "change_30m_pct": -0.192,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1800,7 +1800,7 @@
         "close": 1322.959961,
         "change_30m_pct": 0.138,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1819,7 +1819,7 @@
         "close": 358.51001,
         "change_30m_pct": 0.313,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1838,7 +1838,7 @@
         "close": 141.679993,
         "change_30m_pct": 0.707,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1857,7 +1857,7 @@
         "close": 64.559998,
         "change_30m_pct": -0.07,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1876,7 +1876,7 @@
         "close": 180.5,
         "change_30m_pct": 0.105,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1895,7 +1895,7 @@
         "close": 57.5,
         "change_30m_pct": 0.701,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1927,7 +1927,7 @@
         "close": 91.309998,
         "change_30m_pct": 0.645,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1946,7 +1946,7 @@
         "close": 69.065002,
         "change_30m_pct": 0.007,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1965,7 +1965,7 @@
         "close": 317.709991,
         "change_30m_pct": 0.341,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -1984,7 +1984,7 @@
         "close": 46.740002,
         "change_30m_pct": 0.657,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2003,7 +2003,7 @@
         "close": 80.580002,
         "change_30m_pct": 0.338,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2022,7 +2022,7 @@
         "close": 819.48999,
         "change_30m_pct": 0.562,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2041,7 +2041,7 @@
         "close": 169.830002,
         "change_30m_pct": 0.47,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2060,7 +2060,7 @@
         "close": 430.86499,
         "change_30m_pct": 0.089,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2079,7 +2079,7 @@
         "close": 668.039978,
         "change_30m_pct": 0.329,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2098,7 +2098,7 @@
         "close": 309.019989,
         "change_30m_pct": 0.204,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2117,7 +2117,7 @@
         "close": 116.559998,
         "change_30m_pct": 0.778,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2136,7 +2136,7 @@
         "close": 581.530029,
         "change_30m_pct": 0.257,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2155,7 +2155,7 @@
         "close": 268.309998,
         "change_30m_pct": 0.093,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2174,7 +2174,7 @@
         "close": 28.85,
         "change_30m_pct": 0.296,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2193,7 +2193,7 @@
         "close": 144.550003,
         "change_30m_pct": -0.279,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2212,7 +2212,7 @@
         "close": 289.309998,
         "change_30m_pct": 0.003,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2231,7 +2231,7 @@
         "close": 1423.469971,
         "change_30m_pct": 0.187,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2250,7 +2250,7 @@
         "close": 362.190002,
         "change_30m_pct": 0.072,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2269,7 +2269,7 @@
         "close": 86.050003,
         "change_30m_pct": 0.134,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2288,7 +2288,7 @@
         "close": 485.25,
         "change_30m_pct": 0.052,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2307,7 +2307,7 @@
         "close": 174.919998,
         "change_30m_pct": 0.333,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2326,7 +2326,7 @@
         "close": 1018.880005,
         "change_30m_pct": -0.039,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2345,7 +2345,7 @@
         "close": 421.76001,
         "change_30m_pct": 0.405,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2364,7 +2364,7 @@
         "close": 94.065002,
         "change_30m_pct": -0.133,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2383,7 +2383,7 @@
         "close": 706.109985,
         "change_30m_pct": 0.471,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2402,7 +2402,7 @@
         "close": 232.600006,
         "change_30m_pct": 0.488,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2421,7 +2421,7 @@
         "close": 103.800003,
         "change_30m_pct": 0.499,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2440,7 +2440,7 @@
         "close": 175.899994,
         "change_30m_pct": -0.159,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2459,7 +2459,7 @@
         "close": 95.699997,
         "change_30m_pct": 0.348,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2478,7 +2478,7 @@
         "close": 138.100006,
         "change_30m_pct": 0.112,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2497,7 +2497,7 @@
         "close": 1105.140015,
         "change_30m_pct": 0.214,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2516,7 +2516,7 @@
         "close": 126.730003,
         "change_30m_pct": -0.012,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2535,7 +2535,7 @@
         "close": 176.869995,
         "change_30m_pct": -0.237,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2554,7 +2554,7 @@
         "close": 356.76001,
         "change_30m_pct": -0.133,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2573,7 +2573,7 @@
         "close": 239.539993,
         "change_30m_pct": -0.258,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2592,7 +2592,7 @@
         "close": 284.709991,
         "change_30m_pct": -0.142,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2611,7 +2611,7 @@
         "close": 109.379997,
         "change_30m_pct": -0.527,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2630,7 +2630,7 @@
         "close": 34.759998,
         "change_30m_pct": -0.401,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2649,7 +2649,7 @@
         "close": 130.0,
         "change_30m_pct": 0.092,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2668,7 +2668,7 @@
         "close": 24.455999,
         "change_30m_pct": -0.363,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2687,7 +2687,7 @@
         "close": 48.445,
         "change_30m_pct": -0.35,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2706,7 +2706,7 @@
         "close": 22.9,
         "change_30m_pct": -0.218,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2725,7 +2725,7 @@
         "close": 162.270004,
         "change_30m_pct": 0.229,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2744,7 +2744,7 @@
         "close": 212.220001,
         "change_30m_pct": -0.099,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2763,7 +2763,7 @@
         "close": 137.330002,
         "change_30m_pct": -0.261,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2782,7 +2782,7 @@
         "close": 48.43,
         "change_30m_pct": -0.01,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2801,7 +2801,7 @@
         "close": 586.539978,
         "change_30m_pct": -0.077,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2820,7 +2820,7 @@
         "close": 670.169983,
         "change_30m_pct": 0.024,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2839,7 +2839,7 @@
         "close": 336.779999,
         "change_30m_pct": 0.068,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2858,7 +2858,7 @@
         "close": 169.460007,
         "change_30m_pct": -0.006,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2877,7 +2877,7 @@
         "close": 627.280029,
         "change_30m_pct": 0.444,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2896,7 +2896,7 @@
         "close": 60.240002,
         "change_30m_pct": -0.199,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2915,7 +2915,7 @@
         "close": 12.925,
         "change_30m_pct": 0.426,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2934,7 +2934,7 @@
         "close": 177.820007,
         "change_30m_pct": 0.407,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2953,7 +2953,7 @@
         "close": 59.759499,
         "change_30m_pct": 2.083,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2972,7 +2972,7 @@
         "close": 293.019989,
         "change_30m_pct": 0.94,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -2991,7 +2991,7 @@
         "close": 186.509995,
         "change_30m_pct": 1.298,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3010,7 +3010,7 @@
         "close": 384.0,
         "change_30m_pct": 1.228,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3029,7 +3029,7 @@
         "close": 267.309998,
         "change_30m_pct": -0.354,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3048,7 +3048,7 @@
         "close": 466.609985,
         "change_30m_pct": -0.056,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3067,7 +3067,7 @@
         "close": 84.459999,
         "change_30m_pct": -0.401,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3086,7 +3086,7 @@
         "close": 276.649994,
         "change_30m_pct": 0.494,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3105,7 +3105,7 @@
         "close": 150.509995,
         "change_30m_pct": 0.414,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3124,7 +3124,7 @@
         "close": 422.920013,
         "change_30m_pct": -0.001,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3143,7 +3143,7 @@
         "close": 38.650002,
         "change_30m_pct": -0.129,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3162,7 +3162,7 @@
         "close": 168.520004,
         "change_30m_pct": -0.018,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3181,7 +3181,7 @@
         "close": 357.640015,
         "change_30m_pct": -0.137,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3200,7 +3200,7 @@
         "close": 41.224998,
         "change_30m_pct": 0.061,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3219,7 +3219,7 @@
         "close": 114.419998,
         "change_30m_pct": 0.373,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3238,7 +3238,7 @@
         "close": 11.9601,
         "change_30m_pct": 0.773,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3257,7 +3257,7 @@
         "close": 84.379997,
         "change_30m_pct": 0.62,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3276,7 +3276,7 @@
         "close": 728.159973,
         "change_30m_pct": 0.249,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3295,7 +3295,7 @@
         "close": 654.549988,
         "change_30m_pct": 0.253,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3314,7 +3314,7 @@
         "close": 359.929993,
         "change_30m_pct": 0.248,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3333,7 +3333,7 @@
         "close": 669.369995,
         "change_30m_pct": 0.253,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3352,7 +3352,7 @@
         "close": 275.839996,
         "change_30m_pct": 0.109,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3371,7 +3371,7 @@
         "close": 507.730011,
         "change_30m_pct": 0.172,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3390,7 +3390,7 @@
         "close": 101.57,
         "change_30m_pct": 0.148,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3409,7 +3409,7 @@
         "close": 59.130001,
         "change_30m_pct": 0.365,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3428,7 +3428,7 @@
         "close": 67.940002,
         "change_30m_pct": 0.147,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3447,7 +3447,7 @@
         "close": 54.240002,
         "change_30m_pct": 0.25,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3466,7 +3466,7 @@
         "close": 160.770004,
         "change_30m_pct": 0.287,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3485,7 +3485,7 @@
         "close": 56.439999,
         "change_30m_pct": 0.284,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3504,7 +3504,7 @@
         "close": 62.900002,
         "change_30m_pct": 0.207,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3523,7 +3523,7 @@
         "close": 185.360001,
         "change_30m_pct": 0.146,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3542,7 +3542,7 @@
         "close": 170.679993,
         "change_30m_pct": 0.106,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3561,7 +3561,7 @@
         "close": 92.620003,
         "change_30m_pct": 0.092,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3580,7 +3580,7 @@
         "close": 119.940002,
         "change_30m_pct": 0.196,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3599,7 +3599,7 @@
         "close": 44.400002,
         "change_30m_pct": 0.101,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3618,7 +3618,7 @@
         "close": 346.829987,
         "change_30m_pct": 0.118,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     },
@@ -3637,7 +3637,7 @@
         "close": 41.709999,
         "change_30m_pct": 0.265,
         "close_candle_start_utc": "2026-12-04T20:30:00+00:00",
-        "age_minutes": 219.4,
+        "age_minutes": 667.4,
         "source": "Yahoo Finance intraday (30m, delayed possible)"
       }
     }
