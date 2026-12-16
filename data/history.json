@@ -2,13 +2,6 @@
   "schema_version": 1,
   "samples": [
     {
-      "time_utc": "2026-11-09T20:06:03+00:00",
-      "model_coverage": 170,
-      "recent_30m_quotes": 172,
-      "buy_candidates": 0,
-      "sell_if_held": 89
-    },
-    {
       "time_utc": "2026-11-10T02:41:22+00:00",
       "model_coverage": 170,
       "recent_30m_quotes": 53,
@@ -668,6 +661,13 @@
     },
     {
       "time_utc": "2026-12-15T11:22:29+00:00",
+      "model_coverage": 170,
+      "recent_30m_quotes": 52,
+      "buy_candidates": 0,
+      "sell_if_held": 100
+    },
+    {
+      "time_utc": "2026-12-16T05:12:59+00:00",
       "model_coverage": 170,
       "recent_30m_quotes": 52,
       "buy_candidates": 0,
